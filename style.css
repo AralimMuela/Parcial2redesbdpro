@@ -1,0 +1,152 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #e6e6e6;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 800px;
+    background: #ffffff;
+    margin: auto;
+    padding: 25px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00649633;
+}
+
+h2, h3 {
+    color: #034064;
+    border-bottom: 2px solid #4fc3f7;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+a {
+    color: #0288d1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #01579b;
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #fdfdfd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #81d4fa;
+    color: #004d40;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f9ff;
+}
+
+form {
+    background-color: #f0faff;
+    border: 1px solid #b2ebf2;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #0277bd;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #90caf9;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #0288d1;
+    outline: none;
+    box-shadow: 0 0 4px #4fc3f7;
+}
+
+input[type="submit"] {
+    background-color: #056491;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #034064;
+}
+
+.mensaje {
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.mensaje.exito {
+    background-color: #c8e6c9;
+    color: #256029;
+    border: 1px solid #81c784;
+}
+
+.mensaje.error {
+    background-color: #ffcdd2;
+    color: #b71c1c;
+    border: 1px solid #e57373;
+}
+
+a.volver {
+    display: inline-block;
+    margin-top: 15px;
+    color: #00796b;
+}
+
+a.volver:hover {
+    color: #004d40;
+}
+
+.resultado {
+    border: 1px solid #80deea;
+    background-color: #e0f7fa;
+    padding: 15px;
+    border-radius: 8px;
+    white-space: pre-wrap;
+    margin-top: 20px;
+}
+.boton-alta {
+    background-color: #064f8b;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
